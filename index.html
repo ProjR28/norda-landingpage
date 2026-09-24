@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NØRDA — Architecture / Interiors</title>
+    <meta
+      name="description"
+      content="NØRDA develops architecture and interiors guided by materiality, proportion and a deep attention to everyday experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <noscript
+      ><style>
+        .preloader {
+          display: none;
+        }
+      </style></noscript
+    >
+  </head>
+
+  <body>
+    <!-- INTRO (adaptado do template B) -->
+    <div class="preloader" aria-hidden="true">
+      <div class="progress"></div>
+      <div class="pre-mark">NØRDA</div>
+      <div class="pre-meta">Architecture / Interiors</div>
+    </div>
+
+    <!-- NAV -->
+    <header class="nav">
+      <a href="#top" class="nav-brand" data-scroll>NØRDA</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top" data-scroll data-i18n="nav.home">Home</a>
+        <a href="#projects" data-scroll data-i18n="nav.projects">Projects</a>
+        <a href="#studio" data-scroll data-i18n="nav.studio">Studio</a>
+        <a href="#faq" data-scroll data-i18n="nav.faq">FAQ</a>
+        <a href="#inquiry" data-scroll data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch">
+        <button
+          class="lang-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-label="Change language"
+        >
+          <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle
+              cx="12"
+              cy="12"
+              r="9"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+          <span class="lang-current">EN</span>
+        </button>
+        <ul class="lang-menu" role="menu">
+          <li role="none">
+            <button role="menuitem" data-lang="en">English</button>
+          </li>
+          <li role="none">
+            <button role="menuitem" data-lang="pt-BR">Português (BR)</button>
+          </li>
+          <li role="none">
+            <button role="menuitem" data-lang="es">Español</button>
+          </li>
+        </ul>
+      </div>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span>Menu</span>
+      </button>
+    </header>
+
+    <div class="menu" id="menu" aria-hidden="true">
+      <nav class="menu-links" aria-label="Mobile">
+        <a href="#top" data-scroll data-i18n="nav.home">Home</a>
+        <a href="#projects" data-scroll data-i18n="nav.projects">Projects</a>
+        <a href="#studio" data-scroll data-i18n="nav.studio">Studio</a>
+        <a href="#faq" data-scroll data-i18n="nav.faq">FAQ</a>
+        <a href="#inquiry" data-scroll data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch">
+        <button
+          class="lang-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-label="Change language"
+        >
+          <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle
+              cx="12"
+              cy="12"
+              r="9"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+            <path
+              d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+            />
+          </svg>
+          <span class="lang-current">EN</span>
+        </button>
+        <ul class="lang-menu" role="menu">
+          <li role="none">
+            <button role="menuitem" data-lang="en">English</button>
+          </li>
+          <li role="none">
+            <button role="menuitem" data-lang="pt-BR">Português (BR)</button>
+          </li>
+          <li role="none">
+            <button role="menuitem" data-lang="es">Español</button>
+          </li>
+        </ul>
+      </div>
+      <div class="menu-foot">
+        <span data-i18n="footer.address">Architecture / Interiors</span>
+        <span data-i18n="footer.location">São Paulo — Brazil</span>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. HERO -->
+      <section class="hero" id="top">
+        <div class="hero-media">
+          <img
+            src="images/hero-norda.jpeg"
+            alt="Contemporary residential architecture by NØRDA"
+          />
+        </div>
+        <div class="hero-shade"></div>
+        <div class="hero-inner">
+          <h1 class="hero-title">NØRDA</h1>
+          <div class="hero-meta">
+            <span data-i18n="hero.tag1">Architecture / Interiors</span>
+            <span data-i18n="hero.tag2">Scroll</span>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+      </section>
+
+      <!-- 2. MANIFESTO -->
+      <section class="manifesto" id="studio">
+        <div class="wrap grid">
+          <div class="label"><span>(01)</span><span>Studio</span></div>
+          <blockquote class="manifesto-quote">
+            <p data-i18n="manifesto.quote">
+              We create spaces where architecture becomes a quiet expression of
+              how people live.
+            </p>
+          </blockquote>
+          <div class="manifesto-side">
+            <p class="manifesto-text" data-i18n="manifesto.text">
+              NØRDA develops architecture and interiors guided by materiality,
+              proportion and a deep attention to everyday experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SELECTED PROJECTS -->
+      <section class="projects" id="projects">
+        <div class="wrap">
+          <header class="section-head">
+            <div class="label">
+              <span>(02)</span
+              ><span data-i18n="projects.title">Selected Projects</span>
+            </div>
+            <span class="label">03</span>
+          </header>
+
+          <div class="grid projects-grid">
+            <article class="project project--a">
+              <a href="#" class="p-link" data-project="0">
+                <div class="p-media">
+                  <img
+                    src="images/project-01-norda.jpeg"
+                    alt="Casa Vale"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-info">
+                  <span class="p-index">01</span>
+                  <h3 class="p-name"><span>Casa Vale</span></h3>
+                  <p class="p-meta" data-i18n="project.vale.meta">
+                    Residential Architecture — 2026
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <article class="project project--b">
+              <a href="#" class="p-link" data-project="1">
+                <div class="p-media">
+                  <img
+                    src="images/project-02-norda.jpeg"
+                    alt="Apartamento 23"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-info">
+                  <span class="p-index">02</span>
+                  <h3 class="p-name"><span>Apartamento 23</span></h3>
+                  <p class="p-meta" data-i18n="project.23.meta">
+                    Interior Design — 2025
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <article class="project project--c">
+              <a href="#" class="p-link" data-project="2">
+                <div class="p-media">
+                  <img
+                    src="images/project-03-norda.jpeg"
+                    alt="Casa Horizonte"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-info">
+                  <span class="p-index">03</span>
+                  <h3 class="p-name"><span>Casa Horizonte</span></h3>
+                  <p class="p-meta" data-i18n="project.horizonte.meta">
+                    Residential Architecture — 2025
+                  </p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SERVICES / APPROACH -->
+      <section class="services" id="services">
+        <div class="wrap grid">
+          <div class="services-head">
+            <div class="label">
+              <span>(03)</span><span data-i18n="services.title">Services</span>
+            </div>
+            <h2 data-i18n="services.approach">Approach</h2>
+          </div>
+
+          <ul class="service-list">
+            <li class="service">
+              <div class="divider"></div>
+              <span class="s-num">01</span>
+              <div class="s-body">
+                <h3 data-i18n="service.architecture.title">Architecture</h3>
+                <p data-i18n="service.architecture.text">
+                  Residential architecture focused on proportion, materiality
+                  and context.
+                </p>
+              </div>
+            </li>
+            <li class="service">
+              <div class="divider"></div>
+              <span class="s-num">02</span>
+              <div class="s-body">
+                <h3 data-i18n="service.interior.title">Interior Design</h3>
+                <p data-i18n="service.interior.text">
+                  Interior environments designed around atmosphere, function and
+                  detail.
+                </p>
+              </div>
+            </li>
+            <li class="service">
+              <div class="divider"></div>
+              <span class="s-num">03</span>
+              <div class="s-body">
+                <h3 data-i18n="service.spatial.title">Spatial Direction</h3>
+                <p data-i18n="service.spatial.text">
+                  A broader approach to visual identity, objects and spatial
+                  experience.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5. FAQ -->
+      <section class="faq" id="faq">
+        <div class="wrap grid">
+          <div class="faq-head">
+            <div class="label">
+              <span>(04)</span><span data-i18n="faq.title">FAQ</span>
+            </div>
+            <h2 data-i18n="faq.questions">Questions</h2>
+          </div>
+
+          <ul class="faq-list">
+            <li class="faq-item">
+              <button class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q1"
+                  >What is the typical timeline for a residential project?</span
+                >
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a">
+                <p data-i18n="faq.a1">
+                  Most residential projects run between 8 and 14 months, from
+                  initial concept to the final phase of construction, depending
+                  on scope and site conditions.
+                </p>
+              </div>
+            </li>
+
+            <li class="faq-item">
+              <button class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q2"
+                  >Does NØRDA work outside São Paulo?</span
+                >
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a">
+                <p data-i18n="faq.a2">
+                  Yes. We take on select projects across Brazil and
+                  internationally, with site visits scheduled around each phase
+                  of the work.
+                </p>
+              </div>
+            </li>
+
+            <li class="faq-item">
+              <button class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q3"
+                  >Can NØRDA handle both architecture and interiors?</span
+                >
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a">
+                <p data-i18n="faq.a3">
+                  Yes. Architecture and interior design are developed together
+                  whenever possible, so materiality and spatial logic stay
+                  consistent from structure to furniture.
+                </p>
+              </div>
+            </li>
+
+            <li class="faq-item">
+              <button class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q4">How does the first meeting work?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-a">
+                <p data-i18n="faq.a4">
+                  We start with a conversation about the site, the brief and
+                  your expectations, followed by a proposal outlining scope,
+                  phases and estimated fees.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT FORM -->
+      <section class="inquiry" id="inquiry">
+        <div class="wrap grid">
+          <div class="inquiry-head">
+            <div class="label">
+              <span>(05)</span
+              ><span data-i18n="form.contact">Get in touch</span>
+            </div>
+            <h2 data-i18n="form.start-project">Start a project</h2>
+            <p class="inquiry-text" data-i18n="form.inquiry-text">
+              Tell us a little about your project. We reply within two business
+              days.
+            </p>
+          </div>
+
+          <form class="inquiry-form" id="inquiryForm" novalidate>
+            <div class="field">
+              <label for="f-name" data-i18n="form.name">Name</label>
+              <input
+                id="f-name"
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="f-email" data-i18n="form.email">Email</label>
+              <input
+                id="f-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="field">
+              <label for="f-type" data-i18n="form.type">Project type</label>
+              <select id="f-type" name="type" required>
+                <option value="" disabled selected hidden></option>
+                <option
+                  value="architecture"
+                  data-i18n="service.architecture.title"
+                >
+                  Architecture
+                </option>
+                <option value="interior" data-i18n="service.interior.title">
+                  Interior Design
+                </option>
+                <option value="spatial" data-i18n="service.spatial.title">
+                  Spatial Direction
+                </option>
+                <option value="other" data-i18n="form.other">Other</option>
+              </select>
+            </div>
+
+            <div class="field field--area">
+              <label for="f-message" data-i18n="form.message">Message</label>
+              <textarea
+                id="f-message"
+                name="message"
+                rows="1"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="inquiry-submit">
+              <span data-i18n="form.send">Send</span>
+            </button>
+
+            <p class="inquiry-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. FOOTER / CONTACT -->
+    <footer class="footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <span data-i18n="footer.address">Architecture / Interiors</span>
+          <span data-i18n="footer.location">São Paulo — Brazil</span>
+        </div>
+
+        <div class="footer-mid">
+          <div class="footer-contact">
+            <a href="mailto:hello@norda.studio" class="footer-mail"
+              >hello@norda.studio</a
+            >
+            <a href="#" class="footer-social" rel="noopener">Instagram</a>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="#top" data-scroll data-i18n="nav.home">Home</a>
+            <a href="#projects" data-scroll data-i18n="nav.projects">Projects</a>
+            <a href="#studio" data-scroll data-i18n="nav.studio">Studio</a>
+            <a href="#faq" data-scroll data-i18n="nav.faq">FAQ</a>
+            <a href="#inquiry" data-scroll data-i18n="nav.contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-mark" aria-label="NØRDA">NØRDA</div>
+          <p class="footer-copy" data-i18n="footer.copyright">
+            Copyright 2026 NØRDA Studio.
+          </p>
+        </div>
+      </div>
+      <div class="footer-overlay"></div>
+    </footer>
+
+    <!-- 8. MODAL -->
+    <div
+      class="p-modal"
+      id="projectModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project details"
+    >
+      <button class="p-modal-close" type="button" aria-label="Close project">
+        <span></span><span></span>
+      </button>
+
+      <div class="p-modal-nav">
+        <button
+          class="p-modal-prev"
+          type="button"
+          aria-label="Previous project"
+        >
+          ←
+        </button>
+        <span class="p-modal-count"
+          ><span class="p-modal-cur">01</span> / 03</span
+        >
+        <button class="p-modal-next" type="button" aria-label="Next project">
+          →
+        </button>
+      </div>
+
+      <div class="p-modal-stage">
+        <div class="p-modal-media">
+          <img src="" alt="" />
+        </div>
+        <div class="p-modal-info">
+          <span class="p-modal-index"></span>
+          <h2 class="p-modal-title"></h2>
+          <p class="p-modal-meta"></p>
+          <p class="p-modal-desc"></p>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"
+      integrity="sha512-wOeEC+9qERAzhliwBFPDb6t8TiFFxdxG8vhK/Ygs7TuC44bpg8pg/X2/U/u+0X4fK05wb9id1EIipnF02+CFQw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js"
+      integrity="sha512-CuvnoNrIlhT8htAhjvvnA7EB4sUHfRvfFsjq+JvAKPotN8LlelK/lQgX+u9Gxxsl0+lXmEWRMLPv/oKT1W3dPw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"
+      integrity="sha256-gEBHwdk5lzaYO7ONWoQflv63Q/RqUJCiUu3iyhv+Hxk="
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
