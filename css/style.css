@@ -994,6 +994,23 @@ h3 {
 .footer-copy {
   margin-top: 2.5rem;
 }
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+}
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 2.5rem;
+}
+.footer-credit {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(242, 240, 236, 0.4);
+}
 .footer-overlay {
   position: absolute;
   inset: 0;

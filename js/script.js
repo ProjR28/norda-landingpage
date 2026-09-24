@@ -164,6 +164,7 @@ const i18n = {
     "form.message": "Message",
     "form.send": "Send",
     "footer.copyright": "Copyright 2026 NØRDA Studio.",
+    "footer.credit": "Created by Rafael Correa",
   },
 
   "pt-BR": {
@@ -220,6 +221,7 @@ const i18n = {
     "form.message": "Mensagem",
     "form.send": "Enviar",
     "footer.copyright": "Copyright 2026 NØRDA Studio.",
+    "footer.credit": "Criado por Rafael Correa",
   },
 
   es: {
@@ -277,6 +279,7 @@ const i18n = {
     "form.message": "Mensaje",
     "form.send": "Enviar",
     "footer.copyright": "Copyright 2026 NØRDA Studio.",
+    "footer.credit": "Creado por Rafael Correa",
   },
 };
 
